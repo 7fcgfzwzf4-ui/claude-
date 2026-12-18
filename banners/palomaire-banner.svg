@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="600" viewBox="0 0 1920 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4ebe1"/>
+      <stop offset="1" stop-color="#e3cfbd"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b98a67"/>
+      <stop offset="1" stop-color="#8d6244"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="600" fill="url(#bg)"/>
+  <circle cx="1480" cy="300" r="270" fill="#ffffff" opacity="0.45"/>
+  <circle cx="1480" cy="300" r="200" fill="#ffffff" opacity="0.5"/>
+  <!-- stylised long coat silhouette -->
+  <g transform="translate(1480 300)">
+    <path d="M-42 -215 C-20 -240 20 -240 42 -215 L58 -170 L132 -130 L150 150 L118 160 L96 -60 L88 240 L-88 240 L-96 -60 L-118 160 L-150 150 L-132 -130 L-58 -170 Z" fill="url(#coat)"/>
+    <path d="M0 -170 L0 240" stroke="#6f4a31" stroke-width="3"/>
+    <path d="M-88 70 Q0 95 88 70 L88 92 Q0 117 -88 92 Z" fill="#6f4a31"/>
+    <circle cx="-14" cy="-60" r="6" fill="#f4ebe1"/><circle cx="-14" cy="0" r="6" fill="#f4ebe1"/>
+    <circle cx="14" cy="-60" r="6" fill="#f4ebe1"/><circle cx="14" cy="0" r="6" fill="#f4ebe1"/>
+    <path d="M-42 -215 L0 -150 L42 -215" fill="none" stroke="#6f4a31" stroke-width="4"/>
+  </g>
+  <g fill="#8d6244" opacity="0.35">
+    <circle cx="1150" cy="120" r="5"/><circle cx="1790" cy="140" r="7"/>
+    <circle cx="1700" cy="500" r="5"/><circle cx="1210" cy="500" r="7"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#3a2a20">
+    <text x="140" y="170" font-size="26" letter-spacing="9" fill="#8d6244">COLLECTION AUTOMNE · HIVER</text>
+    <text x="140" y="290" font-size="104" font-weight="700">L'élégance</text>
+    <text x="140" y="395" font-size="104" font-style="italic" fill="#8d6244">tout en douceur</text>
+    <text x="140" y="455" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#5a4636">Maille, manteaux et ensembles confortables pour elle.</text>
+    <rect x="140" y="490" width="310" height="68" rx="34" fill="#3a2a20"/>
+    <text x="295" y="535" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f4ebe1" text-anchor="middle" letter-spacing="2">DÉCOUVRIR</text>
+    <text x="490" y="535" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#5a4636">Livraison standard offerte</text>
+  </g>
+  <text x="140" y="80" font-family="Georgia, serif" font-size="30" fill="#3a2a20" letter-spacing="8">PALOMAIRE</text>
+</svg>
